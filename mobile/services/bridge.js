@@ -1,4 +1,4 @@
-const RELAY_URL = 'ws://10.5.244.128:8080';
+const RELAY_URL = process.env.EXPO_PUBLIC_RELAY_URL || 'ws://127.0.0.1:8080';
 
 let ws;
 let retryTimer;
